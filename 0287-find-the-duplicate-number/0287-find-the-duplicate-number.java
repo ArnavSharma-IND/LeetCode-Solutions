@@ -1,22 +1,32 @@
-
 class Solution {
-    public int findDuplicate(int[] nums) {
-        int low = 1;
-        int high = nums.length - 1;
-        while (low < high) {
-            int mid = low + (high - low) / 2;
-            int count = 0;
-            for (int num : nums) {
-                if (num <= mid) {
-                    count++;
-                }
+    public int findDuplicate(int[] arr) {
+        boolean[] freq=new boolean[arr.length+1];
+        for(int i:arr){
+            if(freq[i]){
+                return i;
             }
-            if (count > mid) {
-                high = mid;
-            } else {
-                low = mid + 1;
-            }
+            freq[i]=true;
         }
-        return low;
+        return -1;
+        
+        // int[] freq=new int[arr.length+1];
+        // for(int i:arr){
+        //     freq[i]++;
+        // }
+        // for(int i:arr){
+        //     if(freq[i]>1){
+        //         return i;
+        //     }
+        // }
+        // return -1;
+
+        // HashSet<Integer> obj=new HashSet<>();
+        // for(int i:arr){
+        //     if(obj.contains(i)){
+        //         return i;
+        //     }
+        //     obj.add(i);
+        // }
+        // return -1;
     }
 }
