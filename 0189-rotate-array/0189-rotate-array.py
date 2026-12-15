@@ -1,14 +1,12 @@
 class Solution:
     def rotate(self, nums: list[int], k: int) -> None:
-        n=len(nums)
-        k%=n
-        self.reverse(nums,0,n-1)
-        self.reverse(nums,0,k-1)
-        self.reverse(nums,k,n-1)
-    def reverse(self,nums,start,end):
-        i=start
-        j=end
-        while(i<j):
-            nums[i], nums[j] = nums[j], nums[i]
-            i+=1
-            j-=1
+        n = len(nums)
+        if n == 0:
+            return
+
+        k = k % n
+        t = n - k
+
+        d = nums[t:]
+        del nums[t:]
+        nums[:0] = d
