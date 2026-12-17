@@ -1,29 +1,56 @@
 class Solution:
-    def longestArithmetic(self, nums: List[int]) -> int:
-        ans = 0
+    def longestArithmetic(self, nums: list[int]) -> int:
         n = len(nums)
-        i = 1
+        res = 3
+        l = 0
+        prev = nums[1]
+        d = prev - nums[0]
+        r = 2
 
-        while True:
-            start = i - 1
-            d = nums[i] - nums[i - 1]
+        while r < n:
+            cur = nums[r]
+            d2 = cur - prev
+            if d2 == d:
+                prev = cur
+                r += 1
+                continue
 
-            i += 1
-            while i < n and nums[i] - nums[i - 1] == d:
-                i += 1
-
-            if start >= 2 and nums[start] - nums[start - 2] == d * 2:
-                ans = max(ans, i - start + 2)
+            two_d = d + d
+            if r + 1 < n and (nums[r + 1] - prev) == two_d:
+                i = r + 2
+                i_prev = nums[r + 1]
+                while i < n and nums[i] - i_prev == d:
+                    i_prev = nums[i]
+                    i += 1
+                if i - l > res:
+                    res = i - l
+                if i > r + 2:
+                    l = r + 1
+                    r = i
+                    prev = i_prev
+                    if n - l + 2 <= res:
+                        return res
+                    continue
+            elif l > 1 and (nums[l] - nums[l - 2]) == two_d:
+                if r - l + 2 > res:
+                    res = r - l + 2
             else:
-                ans = max(ans, i - max(start - 1, 0))
+                if r - l + 1 > res:
+                    res = r - l + 1
 
-            if i == n:
-                return ans
+            d = d2
+            l = r - 1
+            prev = cur
+            if n - l + 2 <= res:
+                return res
+            r += 1
 
-            if i < n - 1 and nums[i + 1] - nums[i - 1] == d * 2:
-                j = i + 2
-                while j < n and nums[j] - nums[j - 1] == d:
-                    j += 1
-                ans = max(ans, j - start)
-            else:
-                ans = max(ans, i - start + 1)
+        if l > 1 and (nums[l] - nums[l - 2]) == d + d:
+            if n - l + 2 > res:
+                res = n - l + 2
+        else:
+            tail = n - l + (1 if l > 0 else 0)
+            if tail > res:
+                res = tail
+
+        return res
