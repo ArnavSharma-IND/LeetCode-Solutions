@@ -3,16 +3,20 @@
 #     def __init__(self, x):
 #         self.val = x
 #         self.next = None
-
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
-        if head is None :
+        if not head:
             return False
-        rabbit=head
-        turtle=head
-        while rabbit.next is not None and rabbit.next.next is not None :
-            rabbit=rabbit.next.next
-            turtle=turtle.next
-            if rabbit == turtle :
+        slow = head
+        fast = head.next
+
+        while slow and fast:
+            if slow == fast:
                 return True
+            slow = slow.next
+            if fast.next:
+                fast = fast.next.next
+            else:
+                fast = None
+
         return False
