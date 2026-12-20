@@ -498,6 +498,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
+| [0021-merge-two-sorted-lists](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 ## Graph Theory
@@ -561,6 +562,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
