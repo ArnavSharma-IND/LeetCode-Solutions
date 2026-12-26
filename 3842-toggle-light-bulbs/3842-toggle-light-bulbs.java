@@ -1,21 +1,18 @@
-
-import java.util.*;
-
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        Set<Integer> set = new HashSet<>();
-
-        for (int bulb : bulbs) {
-            if (set.contains(bulb)) {
-                set.remove(bulb);
-            } else {
-                set.add(bulb);
-            }
+        List<Integer> list=new ArrayList<>();
+        boolean arr[]=new boolean[101];
+        for(int i=0;i<bulbs.size();i++){
+            int bulb=bulbs.get(i);
+            arr[bulb]=!arr[bulb];
         }
+        for(int i=0;i<=100;i++){
 
-        List<Integer> result = new ArrayList<>(set);
-        Collections.sort(result);
-
-        return result;
+            if(arr[i]){
+                list.add(i);
+            }
+          
+        }
+          return list;
     }
 }
