@@ -349,6 +349,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0189-rotate-array) |
@@ -525,6 +526,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
@@ -593,6 +595,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
