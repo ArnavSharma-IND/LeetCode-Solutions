@@ -177,6 +177,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0125-valid-palindrome](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0189-rotate-array) |
@@ -531,6 +532,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0021-merge-two-sorted-lists](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
+| [0143-reorder-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 ## Graph Theory
@@ -569,6 +571,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 ## Stack
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
@@ -602,6 +605,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0025-reverse-nodes-in-k-group](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0141-linked-list-cycle](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
