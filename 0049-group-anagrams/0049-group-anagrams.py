@@ -1,12 +1,14 @@
 class Solution:
     def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
-        ht={}
-        for ele in strs:
-            key=''.join(sorted(ele))
-            if key not in ht:
-                ht[key]=[]
-            ht[key].append(ele)
-        ans=[]
-        for key in ht:
-            ans.append(ht[key])
-        return ans
+
+        mappings = {}
+
+        for word in strs:
+            sorted_word = tuple(sorted(word))
+            if sorted_word in mappings:
+                mappings[sorted_word].append(word)
+            else:
+                mappings[sorted_word] = [word]
+        
+        return list(mappings.values())
+        
