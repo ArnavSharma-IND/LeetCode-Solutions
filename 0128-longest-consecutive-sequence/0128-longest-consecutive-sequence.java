@@ -1,23 +1,30 @@
 class Solution {
-    public int longestConsecutive(int[] nums) 
-    {
-        if(nums.length==0 || nums==null) return 0;
-        int[] nodup = Arrays.stream(nums).sorted().distinct().toArray();
-        int count=1;
-        int largest=1;
-        for(int i=0;i<nodup.length-1;i++)
-        {
-            if(nodup[i]+1==nodup[i+1])
-            {
-                count++;
-            }
-            else
-            {
-                largest=Math.max(largest,count);
-                count=1;
-            }
-            
+    public int longestConsecutive(int[] nums) {
+
+        Set<Integer> set = new HashSet<>();
+
+        for (int num : nums) {
+            set.add(num);
         }
-        return Math.max(largest,count);
+
+        int ans = 0;
+
+        for (int num : set) {
+
+            if (!set.contains(num - 1)) {
+
+                int count = 1;
+                int next = num + 1;
+
+                while (set.contains(next)) {
+                    count++;
+                    next++;
+                }
+
+                ans = Math.max(ans, count);
+            }
+        }
+
+        return ans;
     }
 }
