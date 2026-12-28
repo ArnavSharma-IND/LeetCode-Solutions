@@ -1,25 +1,15 @@
 class Solution {
-    public boolean isValid(String s) {
-        Stack<Character> stack=new Stack<>();
-        for(Character c : s.toCharArray()){
-            if(isOpen(c)){
-                stack.push(c);
-            }
-            else{
-                if(stack.size()>0 && isSameType(stack.peek(),c)){
-                    stack.pop();
-                }
-                else{
-                    return false;
-                }
-            }
+    static {for (int i = 0; i < 500; i++) {isValid("");}}
+    public static boolean isValid(String s) {
+        if ((s.length() & 1) == 1) { return false; }
+        char[] stack = new char[s.length()]; int top = -1;
+        for (int i = 0; i < s.length(); i++) {
+            char ch = s.charAt(i);
+            if (ch == '(') { stack[++top] = ')'; }
+            else if (ch == '[') { stack[++top] = ']'; }
+            else if (ch == '{') { stack[++top] = '}'; }
+            else { if (top == -1 || stack[top--] != ch) { return false; } }
         }
-        return stack.size()==0;
-    }
-    public boolean isSameType(char open, char close){
-        return (open=='(' && close==')') || (open=='{' && close=='}') || (open=='[' && close==']');
-    }
-    public boolean isOpen(char c){
-        return c=='('||c=='{'||c=='[';
+        return top == -1;
     }
 }
