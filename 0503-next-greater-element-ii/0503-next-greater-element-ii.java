@@ -1,22 +1,24 @@
-import java.util.*;
 class Solution {
     public int[] nextGreaterElements(int[] nums) {
-        int n = nums.length;
-        int[] answer = new int[n];
-        Arrays.fill(answer, -1);
-        Stack<Integer> stack = new Stack<>();
-        for(int i = 2 * n - 1; i >= 0; i--) {
-            int index = i % n;
-            while(!stack.isEmpty() &&
-                  nums[stack.peek()] <= nums[index]) {
+        Stack<Integer> stack=new Stack<>();
+        stack.push(0);
+        int[] answer=new int[nums.length];
+        for(int i=0;i<nums.length;i++){
+            while(stack.size()>0 && nums[stack.peek()]<nums[i]){
+                answer[stack.peek()]=nums[i];
                 stack.pop();
             }
-            // A. Find and store the next greater element here
-            if(i < n && !stack.isEmpty()) {
-                answer[index] = nums[stack.peek()];
+            stack.push(i);
+        }
+        for(int i=0;i<nums.length;i++){
+            while(stack.size()>0 && nums[stack.peek()]<nums[i]){
+                answer[stack.peek()]=nums[i];
+                stack.pop();
             }
-            // B. Push current index here
-            stack.push(index);
+        }
+        while(stack.size()>0){
+            answer[stack.peek()]=-1;
+            stack.pop();
         }
         return answer;
     }
