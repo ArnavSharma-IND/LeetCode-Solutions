@@ -587,6 +587,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | ------- |
 | [0020-valid-parentheses](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
@@ -628,6 +629,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
