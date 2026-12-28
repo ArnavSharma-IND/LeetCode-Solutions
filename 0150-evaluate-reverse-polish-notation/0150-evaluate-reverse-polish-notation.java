@@ -1,41 +1,40 @@
-
 class Solution {
+
+    private int index;
     public int evalRPN(String[] tokens) {
-        Stack<Integer> stack = new Stack<>();
-
-        for (String token : tokens) {
-            if (isOperator(token)) {
-                int op2 = stack.pop();
-                int op1 = stack.pop();
-
-                int result = evaluate(token, op1, op2);
-                stack.push(result);
-            }
-            else {
-                stack.push(Integer.parseInt(token));
-            }
-        }
-
-        return stack.pop();
+        this.index = tokens.length - 1;
+        return evaluate(tokens);
     }
 
-    public boolean isOperator(String token) {
-        return token.equals("+") || token.equals("-") ||
-               token.equals("*") || token.equals("/");
-    }
+    private int evaluate(String[] tokens) {
+        String token = tokens[index--];
+        return switch (token) {
 
-    public int evaluate(String token, int op1, int op2) {
-        if (token.equals("+")) {
-            return op1 + op2;
-        }
-        else if (token.equals("-")) {
-            return op1 - op2;
-        }
-        else if (token.equals("/")) {
-            return op1 / op2;
-        }
-        else {
-            return op1 * op2;
-        }
+            case "+" -> {
+                int right = evaluate(tokens);
+                int left = evaluate(tokens);
+                yield left + right;
+            }
+
+            case "-" -> {
+                int right = evaluate(tokens);
+                int left = evaluate(tokens);
+                yield left - right;
+            }
+
+            case "*" -> {
+                int right = evaluate(tokens);
+                int left = evaluate(tokens);
+                yield left * right;
+            }
+
+            case "/" -> {
+                int right = evaluate(tokens);
+                int left = evaluate(tokens);
+                yield left / right;
+            }
+            
+            default -> Integer.parseInt(token);
+        };
     }
 }
