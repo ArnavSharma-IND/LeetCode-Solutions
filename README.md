@@ -305,6 +305,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
+| [0038-count-and-say](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
