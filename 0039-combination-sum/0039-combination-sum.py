@@ -1,14 +1,20 @@
-class Solution(object):
-    def combinationSum(self, candidates, target):
-        ret = []
-        self.dfs(candidates, target, [], ret)
-        return ret
-    
-    def dfs(self, nums, target, path, ret):
-        if target < 0:
-            return 
-        if target == 0:
-            ret.append(path)
-            return 
-        for i in range(len(nums)):
-            self.dfs(nums[i:], target-nums[i], path+[nums[i]], ret)
+class Solution:
+    def combinationSum(self, candidates: list[int], target: int) -> list[list[int]]:
+        # for each int, we can select, or skip
+        # so we can do something like backtracking
+        # we want to guarantee that once we skip, we no longer consider this candidate
+        res = []
+        cur = []
+        candidates.sort()
+        def select(i, curSum):
+            if curSum == target:
+                res.append(cur.copy())
+                return
+            for j in range(i, len(candidates)):
+                if curSum + candidates[j] > target:
+                    return
+                cur.append(candidates[j])
+                select(j, curSum + candidates[j])
+                cur.pop()
+        select(0, 0)
+        return res
