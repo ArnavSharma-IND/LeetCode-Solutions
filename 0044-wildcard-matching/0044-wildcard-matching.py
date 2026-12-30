@@ -1,27 +1,84 @@
 class Solution:
-    def isMatch(self, s: str, p: str) -> bool:
+    def isMatch(self, s:str, p:ptr) -> bool:
+        star_idx = match_idx = -1
+        s_idx = p_idx = 0
 
-        n = len(s)
-        m = len(p)
+        while s_idx < len(s):
+            if p_idx < len(p) and (s[s_idx] == p[p_idx] or p[p_idx] == '?'):
+                s_idx += 1
+                p_idx += 1
+            
+            elif p_idx < len(p) and p[p_idx] == '*':
+                star_idx = p_idx
+                match_idx = s_idx
+                p_idx += 1
 
-        dp = [[False] * (m + 1) for _ in range(n + 1)]
+            elif star_idx != -1:
+                s_idx = match_idx + 1
+                match_idx = s_idx
+                p_idx = star_idx + 1
 
-        # Both empty
-        dp[0][0] = True
+            else:
+                return False
 
-        # Empty string matching '*' patterns
-        for j in range(1, m + 1):
-            if p[j - 1] == '*':
-                dp[0][j] = dp[0][j - 1]
+        while p_idx < len(p) and p[p_idx] == '*':
+            p_idx += 1
 
-        # Fill DP table
-        for i in range(1, n + 1):
-            for j in range(1, m + 1):
+        return p_idx == len(p)
 
-                if p[j - 1] == '?' or s[i - 1] == p[j - 1]:
-                    dp[i][j] = dp[i - 1][j - 1]
 
-                elif p[j - 1] == '*':
-                    dp[i][j] = dp[i][j - 1] or dp[i - 1][j]
 
-        return dp[n][m]
+
+    def isMatch_recursive_backtracking(self, s:str, p:ptr) -> bool:
+        new_p = ""
+        prev_c = None
+        for c in p:
+            if c == prev_c == '*':
+                continue
+            prev_c = c
+            new_p += c
+
+        return self._isMatch(s, new_p)
+
+         
+    def _isMatch(self, s: str, p: str) -> bool:
+        if not len(s) and not len(p):
+            return True
+
+        if len(s) and not len(p):
+            return False
+
+        s_i = p_i = 0
+
+           
+        while s_i < len(s) and p_i < len(p):
+            if p[p_i] == '*':
+                """
+                s_z = len(s)
+                while s_z >= s_i:
+                    if self.isMatch(s[s_z:], p[p_i+1:]):
+                        return True
+                    s_z -= 1
+                """
+                while s_i <= len(s):
+                    if self._isMatch(s[s_i:], p[p_i+1:]):
+                        return True
+                    s_i += 1
+                return False
+            elif p[p_i] == '?':
+                p_i += 1
+                s_i += 1
+            else:
+                if s[s_i] != p[p_i]:
+                    return False
+                p_i += 1
+                s_i += 1
+
+        if s_i == len(s):
+            while p_i < len(p) and p[p_i] == '*':
+                p_i += 1
+
+        if s_i == len(s) and p_i == len(p):
+            return True
+
+        return False
