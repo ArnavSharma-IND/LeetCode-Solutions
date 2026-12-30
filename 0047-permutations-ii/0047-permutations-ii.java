@@ -1,54 +1,33 @@
-
-import java.util.*;
-
 class Solution {
     public List<List<Integer>> permuteUnique(int[] nums) {
-
-        List<List<Integer>> list = new ArrayList<>();
-
+        List<List<Integer>> result = new ArrayList<>();
         Arrays.sort(nums);
-
-        boolean[] visited = new boolean[nums.length];
-
-        backTrack(list, new ArrayList<>(), nums, visited);
-
-        return list;
+        boolean[] used = new boolean[nums.length];
+        backtrack(nums, used, new ArrayList<>(), result);
+        return result;
     }
 
-    private void backTrack(
-        List<List<Integer>> list,
-        List<Integer> tempList,
-        int[] nums,
-        boolean[] visited
-    ) {
-
-        if (tempList.size() == nums.length) {
-
-            list.add(new ArrayList<>(tempList));
+    private void backtrack(int[] nums, boolean[] used, List<Integer> current, List<List<Integer>> result) {
+        if (current.size() == nums.length) {
+            result.add(new ArrayList<>(current));
             return;
         }
 
         for (int i = 0; i < nums.length; i++) {
-
-            if (visited[i]) {
+            if (used[i]) {
+                continue;
+            }
+            if (i > 0 && nums[i] == nums[i - 1] && !used[i - 1]) {
                 continue;
             }
 
-            if (i > 0 &&
-                nums[i] == nums[i - 1] &&
-                !visited[i - 1]) {
-                continue;
-            }
+            used[i] = true;
+            current.add(nums[i]);
 
-            visited[i] = true;
+            backtrack(nums, used, current, result);
 
-            tempList.add(nums[i]);
-
-            backTrack(list, tempList, nums, visited);
-
-            tempList.remove(tempList.size() - 1);
-
-            visited[i] = false;
+            current.remove(current.size() - 1);
+            used[i] = false;
         }
     }
 }
