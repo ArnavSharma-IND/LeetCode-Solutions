@@ -1,85 +1,50 @@
-from math import gcd
-
 class Solution:
-    def countSubarrays(self, nums, queries):
-        n = len(nums)
-        q = len(queries)
+    def countSubarrays(self, A, queries):
+        N = len(A)
+        dp, tracks = {}, []
 
-        b1 = [0] * (n + 2)
-        c1 = [0] * (n + 2)
+        for r, x in enumerate(A):
+            old, dp = dp, {(x, x): r}
+            g = m = x
 
-        def add(b, i, x):
-            while i <= n:
-                b[i] += x
-                i += i & -i
+            for (d, mask), lo in old.items():
+                g, m = gcd(g, d), m & mask
+                dp[g, m] = lo
 
-        def sm(b, i):
-            ot = 0
-            while i > 0:
-                ot += b[i]
-                i -= i & -i
-            return ot
+            hi = r + 1
+            for (g, m), lo in dp.items():
+                if g == m:
+                    # Valid starts [lo, hi)
+                    for E, L, H in tracks:
+                        if L[-1] <= lo and H[-1] <= hi:
+                            break
+                    else:
+                        E, L, H = [], [], []
+                        tracks.append((E, L, H))
 
-        def nxt(i, j, x):
-            i += 1
-            j += 1
+                    E.append(r)
+                    L.append(lo)
+                    H.append(hi)
+                hi = lo
 
-            add(b1, i, x)
-            add(b1, j + 1, -x)
+        def ranks(X):
+            freq = [0] * (N + 1)
+            for x in X:
+                freq[x] += 1
+            return list(accumulate(freq))
 
-            add(c1, i, x * (i - 1))
-            add(c1, j + 1, -x * j)
+        ans = [0] * len(queries)
 
-        def pf(i):
-            i += 1
-            return sm(b1, i) * i - sm(c1, i)
+        for E, L, H in tracks:
+            end = ranks(E)
 
-        o = []
+            for X, sign in ((H, 1), (L, -1)):
+                cut = ranks(X)
+                S = list(accumulate(X, initial=0))
 
-        for i in range(q):
-            o.append([queries[i][1], queries[i][0], i])
+                for i, (l, r) in enumerate(queries):
+                    a, b = cut[l], end[r]
+                    if a < b:
+                        ans[i] += sign * (S[b] - S[a] - (b-a)*l)
 
-        o.sort()
-
-        ot = [0] * q
-        p = []
-        k = 0
-
-        for i in range(n):
-            l = [[nums[i], nums[i], 1]]
-
-            for j in range(len(p)):
-                a = p[j][0] & nums[i]
-                b = gcd(p[j][1], nums[i])
-                c = p[j][2]
-
-                if l[-1][0] == a and l[-1][1] == b:
-                    l[-1][2] += c
-                else:
-                    l.append([a, b, c])
-
-            left = 0
-            j = 0
-
-            while j < len(l):
-                c = l[j][2]
-
-                pr1 = i - left - c + 1
-                pr2 = i - left
-
-                if l[j][0] == l[j][1]:
-                    nxt(pr1, pr2, 1)
-
-                left += c
-                j += 1
-
-            p = l
-
-            while k < q and o[k][0] == i:
-                pr = o[k][1]
-                idx = o[k][2]
-
-                ot[idx] = pf(i) - pf(pr - 1)
-                k += 1
-
-        return ot
+        return ans
