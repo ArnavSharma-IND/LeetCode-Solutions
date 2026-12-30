@@ -1,32 +1,24 @@
 class Solution:
     def trap(self, height: list[int]) -> int:
-
-        left = 0
-        right = len(height) - 1
-
-        leftMax = 0
-        rightMax = 0
-
-        water = 0
-
-        while left < right:
-
-            if height[left] < height[right]:
-
-                if height[left] >= leftMax:
-                    leftMax = height[left]
+        l = 0
+        r = len(height) -1
+        lmax = height[l]
+        rmax = height[r]
+        count = 0
+        while l<r:
+            if lmax < rmax:
+                l += 1
+                if height[l] > lmax:
+                    lmax = height[l]
                 else:
-                    water += leftMax - height[left]
-
-                left += 1
-
+                    count += lmax-height[l]
             else:
-
-                if height[right] >= rightMax:
-                    rightMax = height[right]
+                r-=1
+                if height[r] > rmax:
+                    rmax = height[r]
                 else:
-                    water += rightMax - height[right]
+                    count += rmax-height[r]
+        return count
 
-                right -= 1
 
-        return water
+        
