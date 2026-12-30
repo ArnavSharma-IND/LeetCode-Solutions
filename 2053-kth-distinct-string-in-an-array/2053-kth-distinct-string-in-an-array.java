@@ -1,17 +1,15 @@
 class Solution {
     public String kthDistinct(String[] arr, int k) {
-        HashMap<String, Integer> map = new HashMap<>();
 
-        // Count frequency of each string
+        Map<String, Integer> freq = new HashMap<>();
+
         for (String s : arr) {
-            map.put(s, map.getOrDefault(s, 0) + 1);
+            freq.put(s, freq.getOrDefault(s, 0) + 1);
         }
 
-        // Find the kth distinct string in original order
         for (String s : arr) {
-            if (map.get(s) == 1) {
+            if (freq.get(s) == 1) {
                 k--;
-
                 if (k == 0) {
                     return s;
                 }
@@ -19,5 +17,6 @@ class Solution {
         }
 
         return "";
+        
     }
 }
