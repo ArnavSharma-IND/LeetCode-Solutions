@@ -1,117 +1,157 @@
 class Solution {
-    int n;
-    long[] b1, c1;
+    private long[] bit;
+    private int n;
 
-    int gcd(int a, int b) {
+    public long[] countSubarrays(int[] nums, int[][] queries) {
+        n = nums.length;
+        int q = queries.length;
+
+        bit = new long[2 * (n + 1)];
+
+        int[] head = new int[n], next = new int[q];
+        java.util.Arrays.fill(head, -1);
+
+        for (int i = 0; i < q; i++) {
+            int r = queries[i][1];
+            next[i] = head[r];
+            head[r] = i;
+        }
+
+        int[][][] solmirevan = {{nums}, queries};
+        int[] arr = solmirevan[0][0];
+        int[][] qs = solmirevan[1];
+
+        long[] ans = new long[q];
+
+        int[] a = new int[70], g = new int[70];
+        int[] st = new int[70], pref = new int[71];
+
+        int cnt = 0, badTotal = 0;
+        long total = 0;
+
+        for (int r = 0; r < n; r++) {
+            int x = arr[r];
+
+            if (r == 0 || x != arr[r - 1]) {
+                int i = cnt - 1, end = r;
+                int cur = x, old = x;
+                long prev = 0;
+
+                for (; i >= 0; i--) {
+                    int av = a[i], gv = g[i];
+                    int nv = av & x;
+
+                    if (nv == 0) {
+                        cur = 1;
+                    } else if (cur != 1 && gv != old) {
+                        cur = gcd(gv, cur);
+                        old = gv;
+                    }
+
+                    if (nv == av && cur == gv) break;
+
+                    long v = (av == gv) == (nv == cur)
+                        ? 0 : av == gv ? r : -r;
+
+                    if (v != prev)
+                        add(end, prev - v);
+
+                    if (v != 0)
+                        total += v * (end - st[i]);
+
+                    prev = v;
+                    a[i] = nv;
+                    g[i] = cur;
+                    end = st[i];
+                }
+
+                if (prev != 0) add(end, prev);
+
+                a[cnt] = g[cnt] = x;
+                st[cnt] = r;
+
+                int k = i + 1;
+                int bad = pref[k];
+
+                for (int j = k; j <= cnt; j++) {
+                    int av = a[j], gv = g[j];
+                    int l = st[j];
+                    int h = j == cnt ? r + 1 : st[j + 1];
+
+                    if (k == 0 || a[k - 1] != av || g[k - 1] != gv) {
+                        a[k] = av;
+                        g[k] = gv;
+                        st[k] = l;
+                        pref[k++] = bad;
+                    }
+
+                    if (av != gv) bad += h - l;
+                }
+
+                cnt = k;
+                pref[cnt] = badTotal = bad;
+            }
+
+            for (int id = head[r]; id != -1; id = next[id]) {
+                int l = qs[id][0];
+                int len = r - l + 1;
+
+                if (len == 1) {
+                    ans[id] = 1;
+                    continue;
+                }
+
+                int lo = 0, hi = cnt;
+
+                while (lo + 1 < hi) {
+                    int m = (lo + hi) >>> 1;
+
+                    if (st[m] <= l) lo = m;
+                    else hi = m;
+                }
+
+                int bad = badTotal - pref[lo];
+
+                if (a[lo] != g[lo])
+                    bad -= l - st[lo];
+
+                ans[id] = (long) len * (len + 1) / 2
+                        - (long) bad * (r + 1)
+                        + total - prefix(l);
+            }
+        }
+
+        return ans;
+    }
+
+    private static int gcd(int a, int b) {
         while (b != 0) {
-            int temp = a % b;
+            int t = a % b;
             a = b;
-            b = temp;
+            b = t;
         }
         return a;
     }
 
-    void add(long[] b, int i, long x) {
-        while (i <= n) {
-            b[i] += x;
-            i += i & -i;
+    private void add(int pos, long v) {
+        long w = v * pos;
+
+        for (int i = pos + 1; i <= n; i += i & -i) {
+            int j = i << 1;
+            bit[j] += v;
+            bit[j + 1] += w;
         }
     }
 
-    long sum(long[] b, int i) {
-        long ot = 0;
+    private long prefix(int len) {
+        long s = 0, t = 0;
 
-        while (i > 0) {
-            ot += b[i];
-            i -= i & -i;
+        for (int i = len; i > 0; i &= i - 1) {
+            int j = i << 1;
+            s += bit[j];
+            t += bit[j + 1];
         }
 
-        return ot;
-    }
-
-    void nxt(int i, int j, long x) {
-        i++;
-        j++;
-
-        add(b1, i, x);
-        add(b1, j + 1, -x);
-
-        add(c1, i, x * (i - 1));
-        add(c1, j + 1, -x * j);
-    }
-
-    long pf(int i) {
-        i++;
-        return sum(b1, i) * i - sum(c1, i);
-    }
-
-    public long[] countSubarrays(int[] nums, int[][] queries) {
-        n = nums.length;
-
-        b1 = new long[n + 2];
-        c1 = new long[n + 2];
-
-        int q = queries.length;
-        long[] ot = new long[q];
-
-        int[][] o = new int[q][3];
-
-        for (int i = 0; i < q; i++) {
-            o[i][0] = queries[i][1];
-            o[i][1] = queries[i][0];
-            o[i][2] = i;
-        }
-
-        Arrays.sort(o, (a, b) -> Integer.compare(a[0], b[0]));
-
-        ArrayList<int[]> p = new ArrayList<>();
-        int k = 0;
-
-        for (int i = 0; i < n; i++) {
-            ArrayList<int[]> l = new ArrayList<>();
-            l.add(new int[]{nums[i], nums[i], 1});
-
-            for (int j = 0; j < p.size(); j++) {
-                int a = p.get(j)[0] & nums[i];
-                int b = gcd(p.get(j)[1], nums[i]);
-                int c = p.get(j)[2];
-
-                int[] last = l.get(l.size() - 1);
-
-                if (last[0] == a && last[1] == b) {
-                    last[2] += c;
-                } else {
-                    l.add(new int[]{a, b, c});
-                }
-            }
-
-            int left = 0, j = 0;
-
-            while (j < l.size()) {
-                int c = l.get(j)[2];
-
-                int pr1 = i - left - c + 1;
-                int pr2 = i - left;
-
-                if (l.get(j)[0] == l.get(j)[1]) {
-                    nxt(pr1, pr2, 1);
-                }
-
-                left += c;
-                j++;
-            }
-
-            p = l;
-
-            while (k < q && o[k][0] == i) {
-                int pr = o[k][1];
-                int idx = o[k][2];
-
-                ot[idx] = pf(i) - pf(pr - 1);
-                k++;
-            }
-        }
-
-        return ot;
+        return s * len - t;
     }
 }
