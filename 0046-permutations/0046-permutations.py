@@ -1,25 +1,15 @@
 class Solution:
-    def permute(self, nums: list[int]) -> list[list[int]]:
-
+    def permute(self, nums: List[int]) -> List[List[int]]:
         result = []
 
-        self.backTrack(result, [], nums)
+        def backtrack(start):
+            if start == len(nums):
+                result.append(nums[:])
+                return
+            for i in range(start, len(nums)):
+                nums[start], nums[i] = nums[i], nums[start]
+                backtrack(start + 1)
+                nums[start], nums[i] = nums[i], nums[start]
 
+        backtrack(0)
         return result
-
-    def backTrack(self, result, tempList, nums):
-
-        if len(tempList) == len(nums):
-            result.append(tempList.copy())
-
-        else:
-            for i in range(len(nums)):
-
-                if nums[i] in tempList:
-                    continue
-
-                tempList.append(nums[i])
-
-                self.backTrack(result, tempList, nums)
-
-                tempList.pop()
