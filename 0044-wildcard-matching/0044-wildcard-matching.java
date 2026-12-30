@@ -1,37 +1,26 @@
 class Solution {
     public boolean isMatch(String s, String p) {
-
-        int n = s.length();
-        int m = p.length();
-
-        boolean[][] dp = new boolean[n + 1][m + 1];
-
-        dp[0][0] = true;
-
-        // Empty string matching '*' patterns
-        for (int j = 1; j <= m; j++) {
-            if (p.charAt(j - 1) == '*') {
-                dp[0][j] = dp[0][j - 1];
+        int si = 0, pi = 0, match = 0, star = -1;
+        int sn = s.length(), pn = p.length();
+        while (si < sn) {
+            if (pi < pn && (p.charAt(pi) == '?' || p.charAt(pi) == s.charAt(si))) {
+                si++;
+                pi++;
+            } else if (pi < pn && p.charAt(pi) == '*') {
+                star = pi;
+                match = si;
+                pi++;
+            } else if (star != -1) {
+                pi = star + 1;
+                match++;
+                si = match;
+            } else {
+                return false;
             }
         }
-
-        // Fill DP table
-        for (int i = 1; i <= n; i++) {
-            for (int j = 1; j <= m; j++) {
-
-                char sc = s.charAt(i - 1);
-                char pc = p.charAt(j - 1);
-
-                if (pc == '?' || sc == pc) {
-                    dp[i][j] = dp[i - 1][j - 1];
-                }
-
-                else if (pc == '*') {
-                    dp[i][j] = dp[i][j - 1] || dp[i - 1][j];
-                }
-            }
+        while (pi < pn && p.charAt(pi) == '*') {
+            pi++;
         }
-
-        return dp[n][m];
+        return pi == pn;
     }
 }
