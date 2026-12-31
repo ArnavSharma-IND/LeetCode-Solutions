@@ -98,6 +98,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0056-merge-intervals](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -467,6 +468,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0053-maximum-subarray](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
@@ -592,6 +594,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0048-rotate-image](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [1254-number-of-closed-islands](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
