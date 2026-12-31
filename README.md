@@ -336,6 +336,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0049-group-anagrams](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0065-valid-number) |
+| [0067-add-binary](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0242-valid-anagram) |
@@ -403,6 +404,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0048-rotate-image](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
@@ -429,6 +431,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0287-find-the-duplicate-number](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0672-bulb-switcher-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -441,6 +444,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | ------- |
 | [0054-spiral-matrix](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1920-build-array-from-permutation](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
