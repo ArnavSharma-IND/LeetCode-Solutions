@@ -96,6 +96,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0054-spiral-matrix](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
