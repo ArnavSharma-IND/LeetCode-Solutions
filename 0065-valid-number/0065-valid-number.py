@@ -1,6 +1,32 @@
 class Solution:
     def isNumber(self, s: str) -> bool:
-        try:
-            return (float(s) or float(s) == 0) and not ('n' in s or 'N' in s)
-        except:
+        s = s.strip()
+        if not s:
             return False
+
+        seen_digit = False
+        seen_dot = False
+        seen_exp = False
+        exp_has_digit = True
+
+        for i, ch in enumerate(s):
+            if ch.isdigit():
+                seen_digit = True
+                if seen_exp:
+                    exp_has_digit = True
+            elif ch == '.':
+                if seen_dot or seen_exp:
+                    return False
+                seen_dot = True
+            elif ch in 'eE':
+                if seen_exp or not seen_digit:
+                    return False
+                seen_exp = True
+                exp_has_digit = False
+            elif ch in '+-':
+                if i != 0 and s[i - 1] not in 'eE':
+                    return False
+            else:
+                return False
+
+        return seen_digit and exp_has_digit
