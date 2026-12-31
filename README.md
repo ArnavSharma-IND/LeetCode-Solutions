@@ -100,6 +100,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0059-spiral-matrix-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0075-sort-colors](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -337,6 +338,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0058-length-of-last-word](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0076-minimum-window-substring](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0242-valid-anagram) |
@@ -445,6 +447,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0054-spiral-matrix](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1920-build-array-from-permutation](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
