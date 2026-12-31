@@ -632,6 +632,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0040-combination-sum-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0047-permutations-ii) |
+| [0052-n-queens-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -799,4 +800,8 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
