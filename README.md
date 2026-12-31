@@ -99,6 +99,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0057-insert-interval](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
+| [0066-plus-one](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -401,6 +402,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0013-roman-to-integer](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
