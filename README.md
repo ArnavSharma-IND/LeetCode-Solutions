@@ -95,6 +95,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0053-maximum-subarray](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -235,6 +236,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 | [0015-3sum](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
@@ -783,6 +785,7 @@ If you find this repository helpful, consider giving it a ⭐ on GitHub.
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ArnavSharma-IND/LeetCode-Solutions/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
