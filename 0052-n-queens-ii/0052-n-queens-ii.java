@@ -1,44 +1,30 @@
 class Solution {
-    int count = 0;
+    private int count = 0;
+
     public int totalNQueens(int n) {
-        char[][] board = new char[n][n];
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < n; j++) {
-                board[i][j] = '.';
-            }
-        }
-        solve(0, board, n);
+        count = 0;
+        backtrack(0, n, 0, 0, 0);
         return count;
     }
-    private void solve(int row, char[][] board, int n) {
+
+    private void backtrack(int row, int n, int cols, int diag1, int diag2) {
         if (row == n) {
             count++;
             return;
         }
-        for (int col = 0; col < n; col++) {
-            if (isSafe(row, col, board, n)) {
-                board[row][col] = 'Q';
-                solve(row + 1, board, n);
-                board[row][col] = '.';
-            }
+
+        int available = ((1 << n) - 1) & ~(cols | diag1 | diag2);
+        while (available != 0) {
+            int bit = available & -available; // lowest set bit (candidate column)
+            available ^= bit;
+
+            backtrack(
+                row + 1,
+                n,
+                cols | bit,
+                (diag1 | bit) << 1,
+                (diag2 | bit) >> 1
+            );
         }
-    }
-    private boolean isSafe(int row, int col, char[][] board, int n) {
-        for (int i = 0; i < row; i++) {
-            if (board[i][col] == 'Q') {
-                return false;
-            }
-        }
-        for (int i = row - 1, j = col - 1; i >= 0 && j >= 0; i--, j--) {
-            if (board[i][j] == 'Q') {
-                return false;
-            }
-        }
-        for (int i = row - 1, j = col + 1; i >= 0 && j < n; i--, j++) {
-            if (board[i][j] == 'Q') {
-                return false;
-            }
-        }
-        return true;
     }
 }
