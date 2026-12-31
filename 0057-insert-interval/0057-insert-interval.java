@@ -1,36 +1,29 @@
 class Solution {
-    public int[][] insert(int[][] intervals, int[] newInterval) {
 
-        int n = intervals.length;
-        int [][] ans = new int [n + 1][2];
+  public static int[][] insert(int[][] intervals, int[] newInterval) {
+    int n = intervals.length;
+    int start = newInterval[0];
+    int end = newInterval[1];
 
-        for(int i = 0; i < n; i++){
-
-            ans[i] = intervals[i];
-
-        }
-
-        ans[n] = newInterval;
-
-        Arrays.sort(ans , (a , b) ->
-        a[0] - b[0]
-        );
-        
-        List<int[]> list = new ArrayList<>();
-
-        for(int i = 0; i < ans.length; i++){
-
-            if(list.isEmpty() || list.get(list.size() - 1)[1] < ans[i][0]){
-
-                list.add(ans[i]);
-
-            }else{
- 
-                list.get(list.size() - 1)[1] =
-                Math.max(list.get(list.size() - 1)[1] , ans[i][1]);
-
-            }
-        }
-        return list.toArray(new int[list.size()][]);
+    int first = 0;
+    while (first < n && intervals[first][1] < start) {
+      first++;
     }
+
+    int afterLast = n;
+    while (afterLast > first && intervals[afterLast - 1][0] > end) {
+      afterLast--;
+    }
+
+    if (first < afterLast) {
+      start = Math.min(start, intervals[first][0]);
+      end = Math.max(end, intervals[afterLast - 1][1]);
+    }
+
+    int[][] result = new int[n - (afterLast - first) + 1][];
+    System.arraycopy(intervals, 0, result, 0, first);
+    result[first] = new int[] {start, end};
+    System.arraycopy(intervals, afterLast, result, first + 1, n - afterLast);
+    return result;
+  }
 }
