@@ -1,19 +1,27 @@
 class Solution {
     public int secondHighest(String s) {
-        int first = -1,
-            second = -1;
-        for (int i = 0; i < s.length(); i++) {
-            char c = s.charAt(i);
-            if (Character.isDigit(c)) {
-                int num = c - '0';
-                if (num > first) {
-                    second = first;
-                    first = num;
-                } else if (num < first && num > second) {
-                    second = num;
-                }
+        int highest = -1;
+        int secondhighest = -1;
+
+        for (char ch : s.toCharArray()) {
+            char let = (char) (ch - 'a');
+
+            if (ch >= 'a' && ch <= 'z') {
+                continue;
+            }
+
+            int dig = ch - '0';
+
+            if (dig > highest) {
+                secondhighest = highest;
+                highest = dig;
+            } else if (dig == highest) {
+
+            } else if (dig > secondhighest) {
+                secondhighest = dig;
             }
         }
-        return second;
+
+        return secondhighest;
     }
 }
